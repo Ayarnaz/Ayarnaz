@@ -1,7 +1,7 @@
-<img src="assets/header.svg" width="100%" alt="Hi, I'm Ayarnaz. Software engineer in Kandy, Sri Lanka, building full-stack web systems and cross-platform apps, from secure Java backends to React and Flutter front ends.">
+<img src="assets/header.svg" width="100%" alt="Hi, I'm Ayarnaz. Software engineer in Kandy, Sri Lanka, building full-stack software and cross-platform apps, from secure Java backends to React and Flutter front ends.">
 
 <p align="center">
-  <a href="https://github.com/Ayarnaz"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2600&pause=900&color=FFD24A&background=0F3B91&center=true&vCenter=true&width=900&height=52&lines=Full-stack+web+systems%2C+schema+to+interface;Cross-platform+apps+from+one+Flutter+codebase;Secure+Java+backends+and+clean+REST+APIs;React%2C+Next.js+and+TypeScript+front+ends;Serverless+on+the+edge+with+Cloudflare" alt="Full-stack web systems, cross-platform Flutter apps, secure Java backends, React and TypeScript front ends, serverless on the edge"></a>
+  <a href="https://github.com/Ayarnaz"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2600&pause=900&color=FFD24A&background=0F3B91&center=true&vCenter=true&width=900&height=52&lines=Full-stack+software%2C+schema+to+interface;Cross-platform+apps+from+one+Flutter+codebase;Secure+Java+backends+and+clean+REST+APIs;React%2C+Next.js+and+TypeScript+front+ends;Serverless+on+the+edge+with+Cloudflare" alt="Full-stack software, cross-platform Flutter apps, secure Java backends, React and TypeScript front ends, serverless on the edge"></a>
 </p>
 
 <p align="center">

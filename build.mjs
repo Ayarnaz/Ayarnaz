@@ -22,7 +22,7 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" 
 <text class="s f" x="54" y="160" font-size="66" fill="${INK}" textLength="330" lengthAdjust="spacingAndGlyphs" style="animation-delay:.4s">Hi, I'm</text>
 <rect class="f" x="400" y="104" width="320" height="72" fill="${HI}" style="animation-delay:.7s"/>
 <text class="s f" x="412" y="160" font-size="66" fill="${BG}" textLength="296" lengthAdjust="spacingAndGlyphs" style="animation-delay:.7s">Ayarnaz</text>
-<text class="f" x="58" y="222" font-family="${SANS}" font-size="21" fill="${SOFT}" style="animation-delay:.9s">I build full-stack web systems and cross-platform apps,</text>
+<text class="f" x="58" y="222" font-family="${SANS}" font-size="21" fill="${SOFT}" style="animation-delay:.9s">I build full-stack software and cross-platform apps,</text>
 <text class="f" x="58" y="252" font-family="${SANS}" font-size="21" fill="${SOFT}" style="animation-delay:.9s">from secure Java backends to React and Flutter front ends.</text>
 </svg>\n`;
 fs.writeFileSync("assets/header.svg", svg);
